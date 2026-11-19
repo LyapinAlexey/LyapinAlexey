@@ -2,8 +2,8 @@
 
 ### Founder of Weatherender Foundation • Open-source maintainer • Backend developer
 
-![Python](https://img.shields.io/badge/python-3.13-blue?logo=python&logoColor=306998)
-![Flask](https://img.shields.io/badge/Flask-000000?logo=flask&logoColor=white)
+[![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)](https://go.dev/)
+[![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)](https://www.python.org/)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?logo=postgresql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white)
@@ -11,7 +11,7 @@
 ![GitHub_Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
 ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?logo=pytest&logoColor=white)
 ![k6](https://img.shields.io/badge/k6-7D64FF?logo=k6&logoColor=white)
-[![XERJ Corpus Hub](https://img.shields.io/badge/XERJ-Corpus_Hub_Contributor-blue?style=flat-square&logo=github)](https://github.com/xerj-org/xerj)
+[![XERJ Corpus Hub](https://img.shields.io/badge/XERJ-Corpus_Hub_Contributor-blue?style=flat&logo=github)](https://github.com/xerj-org/xerj)
 ---
 
 ## About me
@@ -74,7 +74,7 @@ PostgreSQL • Redis • async data access • migrations • distributed cache 
 Docker • Docker Compose • GitHub Actions • Render • Prometheus • structured JSON logging • Pytest • k6 • Ruff • Mypy
 
 ### Current learning
-C++ • AWS • system design • distributed systems • cloud architecture
+C++ • AWS • system design • cloud architecture • golang
 
 ---
 
