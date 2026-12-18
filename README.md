@@ -31,9 +31,11 @@ I build tools that combine software engineering with real-world operational cons
 ## Selected work
 
 ### Weatherender
+
 Production-grade weather intelligence platform built with Flask, FastAPI, PostgreSQL, Redis, Docker, CI/CD, Pytest, k6, and PyPI packaging.
 
 Features:
+
 - real-time weather and 3-day forecast
 - SSCI snow condition analysis for alpine use cases
 - web UI + CLI + async API in one product
@@ -43,6 +45,7 @@ Features:
 - automated testing and k6 performance validation
 
 Links:
+
 - [GitHub](https://github.com/Weatherender-foundation/Weatherender)
 - [Live demo](https://weather-7icc.onrender.com/)
 - [PyPI](https://pypi.org/project/weatherender/)
@@ -52,6 +55,7 @@ Links:
 [![GitHub forks](https://img.shields.io/github/forks/Weatherender-foundation/Weatherender?style=social)](https://github.com/Weatherender-foundation/Weatherender)
 
 ### Other focused work
+
 - Python backend experiments and automation tools
 - algorithms and data structures practice
 - system design and reliability projects
@@ -62,18 +66,23 @@ Links:
 ## Core capabilities
 
 ### Languages
+
 Python • SQL • Bash • C • C++
 
 ### Backend & APIs
+
 Flask • FastAPI • SQLAlchemy • Alembic • Pydantic v2 • Marshmallow • REST API design • OpenAPI / Swagger
 
 ### Data & caching
+
 PostgreSQL • Redis • async data access • migrations • distributed cache strategies
 
 ### Infrastructure & quality
+
 Docker • Docker Compose • GitHub Actions • Render • Prometheus • structured JSON logging • Pytest • k6 • Ruff • Mypy
 
 ### Current learning
+
 C++ • AWS • system design • cloud architecture • golang
 
 ---
@@ -83,6 +92,7 @@ C++ • AWS • system design • cloud architecture • golang
 Founder of [Weatherender Foundation](https://github.com/weatherender-foundation/weatherender) and [Overclock Foundation](https://github.com/Overclock-foundation/Overclock), with a focus on building practical, production-grade tools for real users.
 
 The projects combine:
+
 - backend engineering
 - operational reliability
 - observability and testing
@@ -90,7 +100,8 @@ The projects combine:
 - developer experience and documentation
 
 **Recognition:**
-* 🏅 My Kotlin/Android implementation from Weatherender was selected by [XERJ](https://github.com/xerj-org/xerj) (an AI-native search engine with 19k+ stars) for their public Corpus Hub as a reference for coding agents.
+
+* 🏅 My code implementation from Weatherender was selected by [XERJ](https://github.com/xerj-org/xerj) (an AI-native search engine with 19k+ stars) for their public Corpus Hub as a reference for coding agents.
 
 ---
 
