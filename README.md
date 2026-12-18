@@ -11,16 +11,16 @@
 ![GitHub_Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
 ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?logo=pytest&logoColor=white)
 ![k6](https://img.shields.io/badge/k6-7D64FF?logo=k6&logoColor=white)
-[![XERJ Corpus Hub](https://img.shields.io/badge/XERJ-Corpus_Hub_Contributor-blue?style=flat&logo=github)](https://github.com/xerj-org/xerj)
+[![XERJ](https://img.shields.io/badge/XERJ-Code_Indexed-blue?style=flat&logo=github)](https://github.com/xerj-org/xerj)
+
 ---
 
 ## About me
 
-Backend developer building production-grade systems since I was 13, with a strong focus on architecture, performance, reliability, and practical engineering. I am preparing for a Computer Science degree and passionate about backend engineering, system design, and open source.
+Backend developer working in Python and Go. I build Weatherender (weather platform for skiers) and Overclock (algorithm benchmarking). I care about tests, CI/CD, and code that survives production. Currently learning Gin, pgx, and AWS and preparing for a Computer Science degree abroad. Also an alpine skier.
 
-I build tools that combine software engineering with real-world operational constraints: caching, resilience, observability, CI/CD, and cloud deployment. I also ski competitively and keep my development rhythm balanced with a demanding training schedule.
-
-- 🎓 Preparing for a Computer Science degree
+- 🟢 Open to interesting projects
+- 🎓 Preparing for a Computer Science degree abroad
 - ⚙️ Building production-grade systems since age 13
 - 🧠 Focused on backend architecture, APIs, infrastructure, and reliability
 - ❄️ Founder of Weatherender Foundation
@@ -32,34 +32,35 @@ I build tools that combine software engineering with real-world operational cons
 
 ### Weatherender
 
-Production-grade weather intelligence platform built with Flask, FastAPI, PostgreSQL, Redis, Docker, CI/CD, Pytest, k6, and PyPI packaging.
+Weather platform for skiers. Flask UI and CLI share a synchronous service pipeline; async FastAPI v2 uses a separate async pipeline. Custom SSCI algorithm detects snow conditions. Redis cache, PostgreSQL, 176 tests (97% coverage), k6 load tests. Published on PyPI and GHCR, deployed on Render + Supabase + Upstash.
+
+Stack: Python 3.13 • Flask • FastAPI • SQLAlchemy • Alembic • PostgreSQL • Redis • Docker • Pytest • k6
 
 Features:
 
-- real-time weather and 3-day forecast
-- SSCI snow condition analysis for alpine use cases
-- web UI + CLI + async API in one product
-- Redis cache + graceful fallback logic
-- PostgreSQL persistence and Alembic migrations
-- Render + Supabase + Upstash production deployment
-- automated testing and k6 performance validation
+- Flask web UI, installable CLI, and async FastAPI v2 API
+- current weather conditions and a 3-day forecast
+- SSCI snow condition analysis based on temperature cycles, wind, snow density, and precipitation
+- Redis TTL cache with graceful fallback and granular rate limiting
+- PostgreSQL persistence via SQLAlchemy and Alembic migrations
+- 176 tests (97% coverage), integration tests, k6 load tests, and GitHub Actions CI/CD
+- PyPI package and GHCR image, deployed on Render + Supabase + Upstash
 
 Links:
 
+- [Project page](https://lyapinalexey.github.io/weatherender/)
 - [GitHub](https://github.com/Weatherender-foundation/Weatherender)
 - [Live demo](https://weather-7icc.onrender.com/)
 - [PyPI](https://pypi.org/project/weatherender/)
-- [Docs](https://github.com/Weatherender-foundation/Weatherender#readme)
 
 [![GitHub stars](https://img.shields.io/github/stars/Weatherender-foundation/Weatherender?style=social)](https://github.com/Weatherender-foundation/Weatherender)
 [![GitHub forks](https://img.shields.io/github/forks/Weatherender-foundation/Weatherender?style=social)](https://github.com/Weatherender-foundation/Weatherender)
 
-### Other focused work
+### Overclock
 
-- Python backend experiments and automation tools
-- algorithms and data structures practice
-- system design and reliability projects
-- API and infrastructure tooling for production environments
+Full-stack polyglot benchmarking platform. Visualizing Big O notation, measuring execution speed, and load-testing algorithms across Python, C#, and Go.
+
+- [GitHub](https://github.com/Overclock-foundation/Overclock)
 
 ---
 
@@ -67,23 +68,43 @@ Links:
 
 ### Languages
 
-Python • SQL • Bash • C • C++
+Python • Go • SQL • C • Bash • C++
 
 ### Backend & APIs
 
-Flask • FastAPI • SQLAlchemy • Alembic • Pydantic v2 • Marshmallow • REST API design • OpenAPI / Swagger
+Flask • FastAPI • SQLAlchemy • Alembic • Pydantic v2 • Marshmallow
 
-### Data & caching
+### Infra & Quality
 
-PostgreSQL • Redis • async data access • migrations • distributed cache strategies
+Docker • PostgreSQL • Redis • GitHub Actions • Pytest • k6 • Ruff • Mypy • Prometheus
 
-### Infrastructure & quality
+### Tools
 
-Docker • Docker Compose • GitHub Actions • Render • Prometheus • structured JSON logging • Pytest • k6 • Ruff • Mypy
+Git • GitHub • VS Code
 
-### Current learning
+### Currently Learning
 
-C++ • AWS • system design • cloud architecture • golang
+Gin • pgx • AWS
+
+---
+
+## How I build
+
+- Test-first, deploy often
+- Keep handlers small and errors explicit
+- Cache with fallbacks, never assume Redis is up
+- CI must pass before merge
+
+---
+
+## Current lines of inquiry
+
+- Go + Gin API v3 migration
+- pgx raw SQL instead of ORM
+- Redis caching strategy
+- Learning C++ and AWS
+
+**Interests:** Backend Architecture • Distributed Systems • Database Internals • CI/CD & Observability • Open Source
 
 ---
 
@@ -91,17 +112,9 @@ C++ • AWS • system design • cloud architecture • golang
 
 Founder of [Weatherender Foundation](https://github.com/weatherender-foundation/weatherender) and [Overclock Foundation](https://github.com/Overclock-foundation/Overclock), with a focus on building practical, production-grade tools for real users.
 
-The projects combine:
-
-- backend engineering
-- operational reliability
-- observability and testing
-- deployment and automation
-- developer experience and documentation
-
 **Recognition:**
 
-* 🏅 My code implementation from Weatherender was selected by [XERJ](https://github.com/xerj-org/xerj) (an AI-native search engine with 19k+ stars) for their public Corpus Hub as a reference for coding agents.
+- 🏅 My Weatherender code is indexed by [XERJ](https://github.com/xerj-org/xerj) (an AI-native search engine with 19k+ stars) in their public Corpus Hub as a reference for coding agents.
 
 ---
 
@@ -115,8 +128,11 @@ The projects combine:
 
 ## Connect
 
-[![Email](https://img.shields.io/badge/Email-alexey.lyapin.inbox-red?style=for-the-badge&logo=gmail)](mailto:Alexeylyapin.inbox)
+[![Email](https://img.shields.io/badge/Email-alexey.lyapin.inbox%40gmail.com-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alexey.lyapin.inbox@gmail.com)
 [![Telegram](https://img.shields.io/badge/Telegram-@LyapinAlexey-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/LyapinAlexey)
+[![X](https://img.shields.io/badge/X-@Lyap1nAlexey-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Lyap1nAlexey)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/79663103702)
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/1568610911583871056)
 [![GitHub](https://img.shields.io/badge/GitHub-LyapinAlexey-black?style=for-the-badge&logo=github)](https://github.com/LyapinAlexey)
 [![Website](https://img.shields.io/badge/Website-lyapinalexey.github.io-6A5ACD?style=for-the-badge)](https://lyapinalexey.github.io/)
 
