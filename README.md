@@ -43,7 +43,7 @@ Features:
 - SSCI snow condition analysis based on temperature cycles, wind, snow density, and precipitation
 - Redis TTL cache with graceful fallback and granular rate limiting
 - PostgreSQL persistence via SQLAlchemy and Alembic migrations
-- 176 tests (97% coverage), integration tests, k6 load tests, and GitHub Actions CI/CD
+- Pytest and Unit test, integration tests, k6 load tests, and GitHub Actions CI/CD
 - PyPI package and GHCR image, deployed on Render + Supabase + Upstash
 
 Links:
@@ -131,7 +131,6 @@ Founder of [Weatherender Foundation](https://github.com/weatherender-foundation/
 [![Email](https://img.shields.io/badge/Email-alexey.lyapin.inbox%40gmail.com-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alexey.lyapin.inbox@gmail.com)
 [![Telegram](https://img.shields.io/badge/Telegram-@LyapinAlexey-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/LyapinAlexey)
 [![X](https://img.shields.io/badge/X-@Lyap1nAlexey-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Lyap1nAlexey)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/79663103702)
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/1568610911583871056)
 [![GitHub](https://img.shields.io/badge/GitHub-LyapinAlexey-black?style=for-the-badge&logo=github)](https://github.com/LyapinAlexey)
 [![Website](https://img.shields.io/badge/Website-lyapinalexey.github.io-6A5ACD?style=for-the-badge)](https://lyapinalexey.github.io/)
